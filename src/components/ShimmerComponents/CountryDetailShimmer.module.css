@@ -1,0 +1,51 @@
+.container {
+  padding: 40px;
+}
+
+.backButton {
+  width: 120px;
+  height: 35px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 40px;
+}
+
+.countryDetails {
+  display: flex;
+  gap: 60px;
+}
+
+.flag {
+  width: 420px;
+  height: 280px;
+  background: #e0e0e0;
+  border-radius: 6px;
+}
+
+.textContainer {
+  flex: 1;
+}
+
+.title {
+  width: 200px;
+  height: 30px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 30px;
+}
+
+.textRow {
+  width: 250px;
+  height: 16px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.border {
+  width: 300px;
+  height: 30px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  margin-top: 40px;
+}
